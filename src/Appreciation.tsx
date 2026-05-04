@@ -11,7 +11,7 @@ function Appreciation() {
           </h1>
           <p className="text-slate-600">
             Terimakasih telah berpartisipasi dalam Survei Persepsi Antikorupsi
-            Pemerintah Kabupaten Mojokerto Tahun 2025 demi terwujudnya pelayanan
+            Pemerintah Kabupaten Mojokerto Tahun 2026 demi terwujudnya pelayanan
             publik Kabupaten Mojokerto yang bersih dan berintegritas.
           </p>
         </div>
